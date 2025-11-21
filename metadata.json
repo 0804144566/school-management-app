@@ -1,0 +1,7 @@
+{
+  "name": "School Management App",
+  "description": "Una aplicación web para la gestión de notas y asistencia escolar, permitiendo a los docentes registrar información y a los padres monitorear el progreso de sus hijos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
